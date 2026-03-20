@@ -1,0 +1,37 @@
+body{
+ background: rgb(248, 191, 220);
+ font Normal 15 pt Arial;
+}
+
+header{
+    color: rgb(171, 25, 93);
+    text-align: center; 
+
+}
+
+section{
+    background: white;
+    border-radius: 10px;   
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.516);
+
+}
+select#flista {
+    width: 150px;
+}
+footer{
+    color: rgb(43, 25, 40);
+    text-align: center;
+    font-style: italic;
+}
+#anotacao {
+    width: 100%;
+    height: 200px;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+}
+

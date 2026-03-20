@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diario do meu humor</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <h1> Diário do meu humor</h1>
+        
+    </header>
+    <section>
+        <h2 id="titulo"></h2>
+        <div id="areaNome"> 
+            <input type="text" id="nome" placeholder="Digite seu nome">
+            <button onclick="salvarNome()">Salvar nome</button>
+        </div>
+        <div id="dias"> </div>
+        <p>Como você está hoje?</p>
+        <div id="humores">
+    <button onclick="mudarHumor('😄')">😄</button>
+    <button onclick="mudarHumor('🙂')">🙂</button>
+    <button onclick="mudarHumor('😐')">😐</button>
+    <button onclick="mudarHumor('😢')">😢</button>
+    <button onclick="mudarHumor('😡')">😡</button>
+ </div>
+    <h3>Seus dias</h3>
+    <div id="listaDias"></div>
+        <div>
+           <textarea id="anotacao"></textarea>
+        </div>
+        <div id="salvar">
+            <p>
+                <input type="button" value="Salvar" onclick="salvar()">
+            </p>
+           
+        </div>
+        <p id="mensagem"></p>
+    </section> 
+    <footer>
+        <p>&copy; Rychellen_Mayara</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
